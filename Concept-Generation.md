@@ -1,5 +1,5 @@
 
-<img width="1180" height="729" alt="Screenshot 2025-10-24 195307" src="https://github.com/user-attachments/assets/d11e1113-bba2-4c92-9470-d67b0b67cd50" />
+
 Concept 1:
 1.Manual Bubble Blower 
 2.Human-powered wand
